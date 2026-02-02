@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine?</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container" id="question-screen">
+        <h1 class="title">Will you be my Valentine?</h1>
+        <div class="heart-decoration">❤️</div>
+        <p class="subtitle">Choose wisely... 💕</p>
+        
+        <div class="buttons">
+            <button id="yes-btn" class="btn yes-btn">Yes! 💖</button>
+            <button id="no-btn" class="btn no-btn">No 😒</button>
+        </div>
+        
+        <p class="hint">Hint: The "No" button is a bit shy... 😉</p>
+    </div>
+
+    <div class="container hidden" id="success-screen">
+        <h1 class="title">Yay! Good Choice!</h1>
+        <div class="gif-container">
+            <!-- Placeholder for a cute gif, using a freely available one or just text/emoji for now if user didn't provide one directly, but I'll try to use a nice placeholder -->
+            <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3pjdjV6Z3lnZnJzZ3h6Z3lnZnJzZ3h6Z3lnZnJzZ3h6Z3lnZnJzZ3h6JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/26BRv0ThflsHCqDrG/giphy.gif" alt="Happy Hearts" class="success-gif">
+        </div>
+        <div class="message-box">
+            <p>I knew you'd say yes! 💖</p>
+            <p>You've made me the happiest person in the world. Can't wait to celebrate this special day with you! 🌹</p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
